@@ -11,9 +11,9 @@ app.post("/bfhl", (req, res) => {
       return res.status(400).json({ is_success: false, message: "Invalid input" });
     }
 
-    const user_id = "john_doe_17091999"; 
-    const email = "john@xyz.com";
-    const roll_number = "ABCD123";
+    const user_id = "saikiranmai_nekkalapu_22052004"; 
+    const email = "saikiranmai.nekkalapu@gmail.com";
+    const roll_number = "22BPS1130";
 
     let odd  = [];
     let even  = [];
